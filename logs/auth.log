@@ -1,0 +1,6 @@
+Feb 20 10:01:22 server sshd[123]: Failed password for root from 192.168.1.10 port 22
+Feb 20 10:01:25 server sshd[123]: Failed password for root from 192.168.1.10 port 22
+Feb 20 10:01:27 server sshd[123]: Failed password for root from 192.168.1.10 port 22
+Feb 20 10:01:30 server sshd[123]: Failed password for root from 192.168.1.10 port 22
+Feb 20 10:01:33 server sshd[123]: Failed password for root from 192.168.1.10 port 22
+Feb 20 10:02:10 server sshd[123]: Accepted password for user from 192.168.1.5 port 22

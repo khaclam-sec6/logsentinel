@@ -1,0 +1,8 @@
+==== INCIDENT REPORT ====
+Generated: 2026-02-20 09:13:58.656392
+
+IP Address : 192.168.1.10
+Attempts   : 5
+Risk Level : HIGH
+Action     : Block IP via firewall
+-------------------------
